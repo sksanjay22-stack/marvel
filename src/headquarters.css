@@ -1,0 +1,224 @@
+.inner:has(.hq) {
+  padding-top: 28px;
+}
+.command {
+  padding: clamp(22px, 4vw, 70px);
+  position: relative;
+  background:
+    linear-gradient(90deg, #08090dfc 4%, #08090dbb 39%, transparent 85%),
+    linear-gradient(0deg, #08090dd9, transparent 45%),
+    var(--b14) center 36% / cover;
+  border: 1px solid #ffffff28;
+  border-bottom: 2px solid #d92736;
+}
+.command h1 {
+  font-size: clamp(50px, 7vw, 126px);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+}
+.command span {
+  background: linear-gradient(#fff, #9da4ae);
+  color: transparent;
+  background-clip: text;
+}
+.command small,
+.telemetry,
+.hqnav,
+.hqfilters,
+.agents {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.command small,
+.report small,
+.brief strong,
+.rail button[aria-pressed="true"] small {
+  color: #ff5864;
+}
+.telemetry {
+  font: 11px monospace;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.telemetry i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ff3747;
+  box-shadow: 0 0 12px red;
+}
+.hqnav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  margin-bottom: 32px;
+  background: #111217;
+}
+.hqnav a {
+  justify-content: center;
+  padding: 21px 5px;
+  color: #c4c6cd;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+}
+.hqnav a:is([aria-current], :hover) {
+  background: linear-gradient(transparent, #ed24341f);
+  border-color: #f32c40;
+  color: white;
+}
+.hqnav [aria-current] svg {
+  color: #ff4250;
+}
+.hqfilters {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.hqfilters label {
+  flex: 1;
+}
+.hqfilters select {
+  min-height: 52px;
+}
+.hq .grid {
+  margin-top: 18px;
+}
+.brief strong {
+  margin-right: 10px;
+  font-family: monospace;
+}
+.files {
+  display: grid;
+  grid-template-columns: 28% 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.rail {
+  display: grid;
+  gap: 8px;
+}
+.rail button {
+  display: grid;
+  text-align: left;
+  padding: 18px;
+  background: #111217;
+  border-left: 2px solid #343640;
+  gap: 4px;
+  font-weight: 600;
+}
+.rail [aria-pressed="true"] {
+  border-color: #ff3747;
+  background: linear-gradient(90deg, #36141b, #14141b);
+}
+.history {
+  border-left: 1px dashed #ffffff50;
+  padding-left: 14px;
+}
+.report {
+  background: linear-gradient(125deg, #191b21, #0b0c10);
+  border: 1px solid #ffffff25;
+  padding: clamp(18px, 3vw, 50px);
+  min-width: 0;
+}
+.report h2 {
+  font-size: clamp(36px, 4vw, 74px);
+  margin: 12px 0;
+}
+.report p {
+  margin: 10px 0 22px;
+  max-width: 65ch;
+}
+.evidence {
+  width: 28%;
+  float: right;
+  margin: 0 0 20px 20px;
+}
+.evidence img {
+  width: 100%;
+}
+.sourcefilm {
+  clear: both;
+  margin-bottom: 24px;
+}
+.agents {
+  flex-wrap: wrap;
+  margin-top: 12px;
+  gap: 8px;
+}
+.agents a {
+  background: #08090db0;
+  font-size: 13px;
+  padding: 5px 12px 5px 5px;
+}
+.agents img {
+  width: 36px;
+  height: 40px;
+  object-fit: cover;
+  object-position: 50% 12%;
+}
+img.f21 {
+  object-position: 96% center;
+}
+@media (max-width: 900px) {
+  .hqnav,
+  .rail {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .files {
+    grid-template-columns: 1fr;
+  }
+  .rail button {
+    font-size: 14px;
+    padding: 12px;
+  }
+  .hqnav a {
+    font-size: 14px;
+  }
+  .hqfilters label {
+    flex-basis: 100%;
+  }
+  .hqfilters select {
+    width: 100%;
+  }
+}
+@media (max-width: 540px) {
+  .command {
+    padding: 130px 14px 20px;
+    background-image:
+      linear-gradient(transparent, #08090ded 67%), var(--b14);
+    background-position: 67% top;
+  }
+  .command h1 {
+    font-size: 12vw;
+  }
+  .command small,
+  .telemetry {
+    font-size: 9px;
+    letter-spacing: 0.5px;
+    gap: 5px;
+  }
+  .hqnav a {
+    font-size: 12px;
+    gap: 5px;
+    padding: 16px 2px;
+  }
+  .hqnav {
+    margin-bottom: 20px;
+  }
+  .report p {
+    font-size: 14px;
+  }
+  .agents a {
+    font-size: 12px;
+  }
+  .history {
+    padding-left: 6px;
+  }
+  .rail button {
+    font-size: 13px;
+  }
+  .report h2 {
+    overflow-wrap: anywhere;
+  }
+}

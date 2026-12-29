@@ -1,0 +1,363 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "hero": 0,
+      "title": "Demon in a Bottle",
+      "year": 1979,
+      "start": "Iron Man #120",
+      "intro": "A malfunctioning suit puts Tony under suspicion while an addiction threatens his life outside the armour."
+    },
+    {
+      "id": 2,
+      "hero": 0,
+      "title": "Armor Wars",
+      "year": 1987,
+      "start": "Iron Man #225",
+      "intro": "Stark tracks stolen designs across the superhuman community and risks his friendships to reclaim them."
+    },
+    {
+      "id": 3,
+      "hero": 1,
+      "title": "The Winter Soldier",
+      "year": 2005,
+      "start": "Captain America #1",
+      "intro": "A murdered enemy and a familiar fighting style lead Steve into a Cold War mystery."
+    },
+    {
+      "id": 4,
+      "hero": 1,
+      "title": "Civil War",
+      "year": 2006,
+      "start": "Civil War #1",
+      "intro": "A disaster turns registration into law. Steve and Tony disagree over who should control the heroes."
+    },
+    {
+      "id": 5,
+      "hero": 2,
+      "title": "The God Butcher",
+      "year": 2012,
+      "start": "Thor: God of Thunder #1",
+      "intro": "Three versions of Thor face the same killer across centuries of missing gods."
+    },
+    {
+      "id": 6,
+      "hero": 2,
+      "title": "Ragnarok",
+      "year": 2004,
+      "start": "Thor #80",
+      "intro": "Asgard faces its destined end. Thor looks for a way out of the cycle itself."
+    },
+    {
+      "id": 7,
+      "hero": 3,
+      "title": "Planet Hulk",
+      "year": 2006,
+      "start": "Incredible Hulk #92",
+      "intro": "Exiled to Sakaar, Hulk finds allies in a gladiatorial arena and a cause worth fighting for."
+    },
+    {
+      "id": 8,
+      "hero": 3,
+      "title": "World War Hulk",
+      "year": 2007,
+      "start": "World War Hulk #1",
+      "intro": "Hulk returns to Earth demanding answers from the heroes who sent him away."
+    },
+    {
+      "id": 9,
+      "hero": 4,
+      "title": "The Name of the Rose",
+      "year": 2010,
+      "start": "Black Widow #1",
+      "intro": "An attack leaves Natasha searching for an enemy who knows the most private parts of her past."
+    },
+    {
+      "id": 10,
+      "hero": 4,
+      "title": "The Itsy-Bitsy Spider",
+      "year": 1999,
+      "start": "Black Widow #1",
+      "intro": "Yelena Belova enters the field determined to prove she deserves the Black Widow name."
+    },
+    {
+      "id": 11,
+      "hero": 5,
+      "title": "My Life as a Weapon",
+      "year": 2012,
+      "start": "Hawkeye #1",
+      "intro": "Clint challenges the landlords of his apartment building. The neighbours have a few surprises for him."
+    },
+    {
+      "id": 12,
+      "hero": 5,
+      "title": "L.A. Woman",
+      "year": 2013,
+      "start": "Hawkeye Annual #1",
+      "intro": "Kate Bishop heads west for a fresh start and a collision with Madame Masque."
+    },
+    {
+      "id": 13,
+      "hero": 6,
+      "title": "If This Be My Destiny…",
+      "year": 1965,
+      "start": "Amazing Spider-Man #31",
+      "intro": "Aunt May needs a cure. Peter’s first days at college become a race against the Master Planner."
+    },
+    {
+      "id": 14,
+      "hero": 6,
+      "title": "Kraven’s Last Hunt",
+      "year": 1987,
+      "start": "Web of Spider-Man #31",
+      "intro": "Kraven sets out to defeat Spider-Man by taking his place. This story crosses three series."
+    },
+    {
+      "id": 15,
+      "hero": 7,
+      "title": "The Oath",
+      "year": 2006,
+      "start": "Doctor Strange: The Oath #1",
+      "intro": "A wounded Strange investigates his own shooting while trying to save Wong."
+    },
+    {
+      "id": 16,
+      "hero": 7,
+      "title": "The Last Days of Magic",
+      "year": 2016,
+      "start": "Doctor Strange #6",
+      "intro": "An army hunts sorcerers across dimensions. Stephen must work out what remains when magic fails."
+    },
+    {
+      "id": 17,
+      "hero": 8,
+      "title": "Panther’s Rage",
+      "year": 1973,
+      "start": "Jungle Action #6",
+      "intro": "T’Challa returns to a divided Wakanda where Killmonger has built a rebellion."
+    },
+    {
+      "id": 18,
+      "hero": 8,
+      "title": "A Nation Under Our Feet",
+      "year": 2016,
+      "start": "Black Panther #1",
+      "intro": "Protests and a growing insurgency force T’Challa to reconsider what his crown means."
+    },
+    {
+      "id": 19,
+      "hero": 9,
+      "title": "House of M",
+      "year": 2005,
+      "start": "House of M #1",
+      "intro": "The Avengers and X-Men gather to decide Wanda’s future before reality shifts around them."
+    },
+    {
+      "id": 20,
+      "hero": 9,
+      "title": "Avengers: The Children’s Crusade",
+      "year": 2010,
+      "start": "Avengers: The Children’s Crusade #1",
+      "intro": "Wiccan and the Young Avengers search for Wanda and clues to his own family history."
+    },
+    {
+      "id": 21,
+      "hero": 10,
+      "title": "Journey into Mystery: Fear Itself",
+      "year": 2011,
+      "start": "Journey into Mystery #622",
+      "intro": "A younger Loki tries to earn trust in Asgard as a god of fear rises."
+    },
+    {
+      "id": 22,
+      "hero": 10,
+      "title": "Agent of Asgard",
+      "year": 2014,
+      "start": "Loki: Agent of Asgard #1",
+      "intro": "Loki accepts secret assignments in exchange for a chance to erase old crimes."
+    },
+    {
+      "id": 23,
+      "hero": 11,
+      "title": "The Thanos Quest",
+      "year": 1990,
+      "start": "Thanos Quest #1",
+      "intro": "Thanos bargains and battles his way through the cosmic beings guarding the Infinity Gems."
+    },
+    {
+      "id": 24,
+      "hero": 11,
+      "title": "The Infinity Gauntlet",
+      "year": 1991,
+      "start": "Infinity Gauntlet #1",
+      "intro": "A cosmic disappearance forces Earth’s survivors to challenge a foe with power over reality."
+    },
+    {
+      "id": 25,
+      "hero": 12,
+      "title": "The Good, the Bad and the Ugly",
+      "year": 2013,
+      "start": "Deadpool #15",
+      "intro": "Wade recruits Wolverine and Captain America to investigate experiments tied to his past."
+    },
+    {
+      "id": 26,
+      "hero": 12,
+      "title": "Dead Presidents",
+      "year": 2012,
+      "start": "Deadpool #1",
+      "intro": "A spell resurrects former US presidents. S.H.I.E.L.D. needs someone willing to fight them."
+    },
+    {
+      "id": 27,
+      "hero": 13,
+      "title": "Weapon X",
+      "year": 1991,
+      "start": "Marvel Comics Presents #72",
+      "intro": "A secret programme tries to turn Logan into a weapon. Watch how the narration shifts between captors and captive."
+    },
+    {
+      "id": 28,
+      "hero": 13,
+      "title": "Old Man Logan",
+      "year": 2008,
+      "start": "Wolverine #66",
+      "intro": "An older Logan breaks his isolation for a dangerous road trip across a conquered America."
+    },
+    {
+      "id": 29,
+      "hero": 14,
+      "title": "Higher, Further, Faster, More",
+      "year": 2014,
+      "start": "Captain Marvel #1",
+      "intro": "Carol leaves Earth to escort a displaced traveller and gets caught in an interstellar dispute."
+    },
+    {
+      "id": 30,
+      "hero": 14,
+      "title": "The Life of Captain Marvel",
+      "year": 2018,
+      "start": "The Life of Captain Marvel #1",
+      "intro": "A trip home to Maine opens a family mystery that reshapes Carol’s understanding of her powers."
+    },
+    {
+      "id": 31,
+      "hero": 15,
+      "title": "To Steal an Ant-Man!",
+      "year": 1979,
+      "start": "Marvel Premiere #47",
+      "intro": "Scott Lang steals a shrinking suit to find the one doctor who might save his daughter."
+    },
+    {
+      "id": 32,
+      "hero": 15,
+      "title": "Astonishing Ant-Man",
+      "year": 2015,
+      "start": "The Astonishing Ant-Man #1",
+      "intro": "Scott tries to run a security business while keeping his daughter safe and former criminals employed."
+    },
+    {
+      "id": 33,
+      "hero": 16,
+      "title": "Brothers & Sisters",
+      "year": 2020,
+      "start": "Shang-Chi #1",
+      "intro": "A succession struggle draws Shang-Chi into a family society he barely knows."
+    },
+    {
+      "id": 34,
+      "hero": 16,
+      "title": "Shang-Chi vs. the Marvel Universe",
+      "year": 2021,
+      "start": "Shang-Chi #1",
+      "intro": "Leading the Five Weapons Society puts Shang-Chi at odds with his superhero friends."
+    },
+    {
+      "id": 35,
+      "hero": 17,
+      "title": "Sam Wilson: Captain America",
+      "year": 2015,
+      "start": "Captain America: Sam Wilson #1",
+      "intro": "Sam takes the shield on the road and finds that the public has competing ideas about Captain America."
+    },
+    {
+      "id": 36,
+      "hero": 17,
+      "title": "Symbol of Truth",
+      "year": 2022,
+      "start": "Captain America: Symbol of Truth #1",
+      "intro": "Sam and Joaquin Torres follow a shipment of vibranium into an international crisis."
+    },
+    {
+      "id": 37,
+      "hero": 18,
+      "title": "Annihilation: Conquest – Star-Lord",
+      "year": 2007,
+      "start": "Annihilation: Conquest – Star-Lord #1",
+      "intro": "Peter Quill assembles a group of unlikely specialists for a desperate mission against the Phalanx."
+    },
+    {
+      "id": 38,
+      "hero": 18,
+      "title": "The Thanos Imperative",
+      "year": 2010,
+      "start": "The Thanos Imperative #1",
+      "intro": "The Guardians confront a universe where death has vanished and life has become a threat."
+    },
+    {
+      "id": 39,
+      "hero": 19,
+      "title": "Under Siege",
+      "year": 1986,
+      "start": "Avengers #270",
+      "intro": "Zemo gathers the Masters of Evil and studies the Avengers’ routines before targeting their home."
+    },
+    {
+      "id": 40,
+      "hero": 19,
+      "title": "Thunderbolts: Justice, Like Lightning",
+      "year": 1997,
+      "start": "Thunderbolts #1",
+      "intro": "New protectors arrive when established heroes disappear. Read the first issue before looking up the roster."
+    },
+    {
+      "id": 41,
+      "hero": 20,
+      "title": "Even an Android Can Cry!",
+      "year": 1968,
+      "start": "Avengers #58",
+      "intro": "The Avengers weigh Vision’s request to join as he searches for the truth about his creation."
+    },
+    {
+      "id": 42,
+      "hero": 20,
+      "title": "The Vision: Little Worse Than a Man",
+      "year": 2015,
+      "start": "Vision #1",
+      "intro": "Vision builds a family and moves to the suburbs. Small compromises begin to threaten their ordinary life."
+    },
+    {
+      "id": 43,
+      "hero": 21,
+      "title": "War Machine: Iron Heart",
+      "year": 2008,
+      "start": "War Machine #1",
+      "intro": "Rhodes takes his cybernetic armour into a conflict where his orders clash with his conscience."
+    },
+    {
+      "id": 44,
+      "hero": 21,
+      "title": "Iron Man: The Iron Age",
+      "year": 1998,
+      "start": "Iron Man: The Iron Age #1",
+      "intro": "Revisit the early days of Stark Industries through the people working closest to Tony."
+    }
+  ],
+  "paths": [
+    ["Cosmic stakes", [23, 24, 37, 38]],
+    ["A divided team", [3, 4, 34, 35, 36]],
+    ["The cost of power", [7, 8, 19, 20]],
+    ["Identity & memory", [41, 42, 27, 28]],
+    ["Street level", [13, 14, 11, 12]]
+  ]
+}

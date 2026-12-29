@@ -1,0 +1,794 @@
+[
+  {
+    "name": "Iron Man",
+    "real": "Tony Stark",
+    "group": "Avengers",
+    "powers": "Powered armour, flight and repulsor beams",
+    "origin": "A captive weapons designer builds a suit to escape and turns his engineering against the arms trade.",
+    "debut": "Tales of Suspense #39 (1963)",
+    "ties": "Pepper Potts, James Rhodes, Peter Parker",
+    "teams": "Avengers, Illuminati (comics)",
+    "fact": "His first suit was grey.",
+    "arc": "A loner who trusts machines learns to trust a team and risks everything for it.",
+    "id": 0,
+    "films": [
+      1,
+      3,
+      6,
+      7,
+      11,
+      13,
+      16,
+      19,
+      22
+    ],
+    "role": "Hero",
+    "skills": "Armour design and battlefield computing",
+    "strength": "Adapts equipment mid-fight",
+    "weakness": "Power loss compromises the suit",
+    "stories": [
+      "Demon in a Bottle",
+      "Armor Wars"
+    ],
+    "scores": [
+      10,
+      8,
+      7,
+      8
+    ],
+    "position": "Technology lead",
+    "achievement": "Redirected the missile over New York and defeated Thanos with the Stones."
+  },
+  {
+    "name": "Captain America",
+    "real": "Steve Rogers",
+    "group": "Avengers",
+    "powers": "Enhanced strength, endurance and shield combat",
+    "origin": "A frail volunteer receives the super soldier serum during World War II and wakes up decades later.",
+    "debut": "Captain America Comics #1 (1941)",
+    "ties": "Bucky Barnes, Peggy Carter, Sam Wilson",
+    "teams": "Avengers, Invaders (comics)",
+    "fact": "His original shield had a pointed base.",
+    "arc": "Steve questions the institutions he serves and eventually hands his shield to Sam.",
+    "id": 1,
+    "films": [
+      5,
+      6,
+      9,
+      11,
+      13,
+      16,
+      19,
+      22
+    ],
+    "role": "Hero",
+    "skills": "Shield ricochets and field command",
+    "strength": "Holds teams together under pressure",
+    "weakness": "Limited ranged options without his shield",
+    "stories": [
+      "The Winter Soldier",
+      "Civil War"
+    ],
+    "scores": [
+      7,
+      6,
+      6,
+      6
+    ],
+    "position": "Field commander",
+    "achievement": "Coordinated the defence of Manhattan and returned the Stones to their timelines."
+  },
+  {
+    "name": "Thor",
+    "real": "Thor Odinson",
+    "group": "Avengers",
+    "powers": "Lightning, immense strength and enchanted weapons",
+    "origin": "Odin exiles his reckless son to Earth, where Thor must learn what makes a person worthy.",
+    "debut": "Journey into Mystery #83 (1962)",
+    "ties": "Loki, Jane Foster, Odin",
+    "teams": "Avengers, Revengers",
+    "fact": "Mjolnir carries a test of worthiness.",
+    "arc": "The prince loses a kingdom and discovers that protecting people matters more than a throne.",
+    "id": 2,
+    "films": [
+      4,
+      6,
+      8,
+      11,
+      17,
+      19,
+      22,
+      29
+    ],
+    "role": "Hero",
+    "skills": "Weather control and weapon recall",
+    "strength": "Excels in sustained aerial fights",
+    "weakness": "Pride can cloud his judgement",
+    "stories": [
+      "The God Butcher",
+      "Ragnarok"
+    ],
+    "scores": [
+      6,
+      10,
+      9,
+      10
+    ],
+    "position": "Heavy assault",
+    "achievement": "Helped destroy the falling Sokovian landmass and forged Stormbreaker."
+  },
+  {
+    "name": "Hulk",
+    "real": "Bruce Banner",
+    "group": "Avengers",
+    "powers": "Gamma transformation, strength and healing",
+    "origin": "A gamma experiment leaves a scientist sharing his life with a powerful second identity.",
+    "debut": "The Incredible Hulk #1 (1962)",
+    "ties": "Betty Ross, Natasha Romanoff, Thor",
+    "teams": "Avengers, Defenders (comics)",
+    "fact": "The first comic printed Hulk in grey.",
+    "arc": "Bruce moves from suppressing Hulk to integrating his strength with a scientist’s mind.",
+    "id": 3,
+    "films": [
+      2,
+      6,
+      7,
+      11,
+      17,
+      19,
+      21,
+      22,
+      25
+    ],
+    "role": "Hero",
+    "skills": "Gamma expertise as Banner and seismic strikes as Hulk",
+    "strength": "Strength grows with anger",
+    "weakness": "Collateral damage in confined spaces",
+    "stories": [
+      "Planet Hulk",
+      "World War Hulk"
+    ],
+    "scores": [
+      9,
+      10,
+      6,
+      10
+    ],
+    "position": "Science and heavy rescue",
+    "achievement": "Restored the population lost in the Snap."
+  },
+  {
+    "name": "Black Widow",
+    "real": "Natasha Romanoff",
+    "group": "Avengers",
+    "powers": "Espionage, martial arts and infiltration",
+    "origin": "Trained in the Red Room, she defects and uses her skills to dismantle the systems that shaped her.",
+    "debut": "Tales of Suspense #52 (1964)",
+    "ties": "Clint Barton, Yelena Belova, Steve Rogers",
+    "teams": "S.H.I.E.L.D., Avengers",
+    "fact": "Her comic debut put her at odds with Iron Man.",
+    "arc": "A spy with a hidden past becomes the person holding the scattered Avengers together.",
+    "id": 4,
+    "films": [
+      3,
+      6,
+      9,
+      11,
+      13,
+      19,
+      22,
+      24
+    ],
+    "role": "Hero",
+    "skills": "Undercover work and close combat",
+    "strength": "Reads opponents quickly",
+    "weakness": "Human vulnerability to injury",
+    "stories": [
+      "The Name of the Rose",
+      "The Itsy-Bitsy Spider"
+    ],
+    "scores": [
+      8,
+      3,
+      4,
+      4
+    ],
+    "position": "Intelligence lead",
+    "achievement": "Closed the New York portal and gave her life to secure the Soul Stone."
+  },
+  {
+    "name": "Hawkeye",
+    "real": "Clint Barton",
+    "group": "Avengers",
+    "powers": "Precision archery, trick arrows and tactics",
+    "origin": "A gifted marksman works for S.H.I.E.L.D. and joins the defence of New York after escaping Loki’s control.",
+    "debut": "Tales of Suspense #57 (1964)",
+    "ties": "Natasha Romanoff, Laura Barton, Kate Bishop",
+    "teams": "Avengers, West Coast Avengers (comics)",
+    "fact": "He also operates as Ronin.",
+    "arc": "Clint faces the consequences of revenge and finds a new role mentoring Kate.",
+    "id": 5,
+    "films": [
+      4,
+      6,
+      11,
+      13,
+      22
+    ],
+    "role": "Hero",
+    "skills": "Trick arrows and improvised weapons",
+    "strength": "Exceptional aim under pressure",
+    "weakness": "Limited ammunition",
+    "stories": [
+      "My Life as a Weapon",
+      "L.A. Woman"
+    ],
+    "scores": [
+      7,
+      3,
+      4,
+      4
+    ],
+    "position": "Overwatch",
+    "achievement": "Directed allies from the rooftops of Manhattan and recovered the Soul Stone."
+  },
+  {
+    "name": "Spider-Man",
+    "real": "Peter Parker",
+    "group": "Allies",
+    "powers": "Wall crawling, spider sense and mechanical web shooters",
+    "origin": "A spider bite gives a student extraordinary reflexes and a difficult choice about how to use them.",
+    "debut": "Amazing Fantasy #15 (1962)",
+    "ties": "May Parker, MJ, Tony Stark",
+    "teams": "Avengers, Future Foundation (comics)",
+    "fact": "Peter designs his own web fluid in the original comics.",
+    "arc": "A teenager eager for recognition learns how much responsibility can cost.",
+    "id": 6,
+    "films": [
+      13,
+      16,
+      19,
+      22,
+      23,
+      27
+    ],
+    "role": "Hero",
+    "skills": "Web chemistry and acrobatics",
+    "strength": "Spider-sense warns of danger",
+    "weakness": "Web fluid runs out",
+    "stories": [
+      "If This Be My Destiny…",
+      "Kraven’s Last Hunt"
+    ],
+    "scores": [
+      8,
+      7,
+      7,
+      7
+    ],
+    "position": "Rapid response",
+    "achievement": "Helped rescue Doctor Strange aboard the Q-Ship."
+  },
+  {
+    "name": "Doctor Strange",
+    "real": "Stephen Strange",
+    "group": "Allies",
+    "powers": "Portals, protective spells and astral projection",
+    "origin": "A surgeon seeking a cure for his injured hands discovers the mystic arts at Kamar-Taj.",
+    "debut": "Strange Tales #110 (1963)",
+    "ties": "Wong, Christine Palmer, the Ancient One",
+    "teams": "Masters of the Mystic Arts, Defenders (comics)",
+    "fact": "His cloak can act independently.",
+    "arc": "Stephen learns that another person may be better placed to save the day.",
+    "id": 7,
+    "films": [
+      14,
+      17,
+      19,
+      22,
+      27,
+      28
+    ],
+    "role": "Hero",
+    "skills": "Astral projection and protective wards",
+    "strength": "Can redirect attacks through portals",
+    "weakness": "Some spells require uninterrupted focus",
+    "stories": [
+      "The Oath",
+      "The Last Days of Magic"
+    ],
+    "scores": [
+      9,
+      3,
+      6,
+      5
+    ]
+  },
+  {
+    "name": "Black Panther",
+    "real": "T’Challa",
+    "group": "Allies",
+    "powers": "Enhanced senses, combat and a vibranium suit",
+    "origin": "Wakanda’s prince inherits a duty to protect his nation and must decide how it should engage with the world.",
+    "debut": "Fantastic Four #52 (1966)",
+    "ties": "Shuri, Nakia, Killmonger",
+    "teams": "Wakandan royal family, Avengers (comics)",
+    "fact": "Black Panther is a mantle shared by generations.",
+    "arc": "He rejects vengeance and opens Wakanda to cooperation.",
+    "id": 8,
+    "films": [
+      13,
+      18,
+      19,
+      22
+    ],
+    "role": "Hero",
+    "skills": "Vibranium technology and covert operations",
+    "strength": "Combines strategy with agility",
+    "weakness": "Duties to Wakanda divide his attention",
+    "stories": [
+      "Panther’s Rage",
+      "A Nation Under Our Feet"
+    ],
+    "scores": [
+      9,
+      6,
+      6,
+      7
+    ]
+  },
+  {
+    "name": "Scarlet Witch",
+    "real": "Wanda Maximoff",
+    "group": "Avengers",
+    "powers": "Chaos magic, telekinesis and reality manipulation",
+    "origin": "Experiments with the Mind Stone amplify Wanda’s latent magic after a childhood marked by war.",
+    "debut": "X-Men #4 (1964)",
+    "ties": "Pietro Maximoff, Vision, Agatha Harkness",
+    "teams": "Avengers, Brotherhood of Evil Mutants (comics)",
+    "fact": "Her earliest comic powers altered probability.",
+    "arc": "A defender of Sokovia becomes dangerously willing to reshape reality after repeated loss.",
+    "id": 9,
+    "films": [
+      9,
+      11,
+      13,
+      19,
+      22,
+      28
+    ],
+    "role": "Hero",
+    "skills": "Hexes and mental manipulation",
+    "strength": "Can reshape an entire battlefield",
+    "weakness": "Grief can compromise control",
+    "stories": [
+      "House of M",
+      "Avengers: The Children’s Crusade"
+    ],
+    "scores": [
+      7,
+      4,
+      6,
+      6
+    ],
+    "position": "Area defence",
+    "achievement": "Held back Thanos while destroying the Mind Stone before he reversed time."
+  },
+  {
+    "name": "Loki",
+    "real": "Loki Laufeyson",
+    "group": "Rivals",
+    "powers": "Illusions, shapeshifting and sorcery",
+    "origin": "Raised in Asgard, Loki discovers his Frost Giant heritage and challenges his brother’s place in the family.",
+    "debut": "Journey into Mystery #85 (1962, modern incarnation)",
+    "ties": "Thor, Frigga, Sylvie",
+    "teams": "Asgardian royal family, TVA collaborator",
+    "fact": "His escape in Endgame creates a branch followed in the Loki series.",
+    "arc": "One version of the trickster grows from seeking a throne to protecting countless timelines.",
+    "id": 10,
+    "films": [
+      4,
+      6,
+      8,
+      17,
+      19,
+      22
+    ],
+    "role": "Antihero",
+    "skills": "Shapeshifting and misdirection",
+    "strength": "Turns rivalries into leverage",
+    "weakness": "A need for recognition exposes his plans",
+    "stories": [
+      "Journey into Mystery: Fear Itself",
+      "Agent of Asgard"
+    ],
+    "scores": [
+      8,
+      7,
+      6,
+      8
+    ]
+  },
+  {
+    "name": "Thanos",
+    "real": "Thanos of Titan",
+    "group": "Rivals",
+    "powers": "Titan physiology, strategy and Infinity Gauntlet mastery",
+    "origin": "Haunted by Titan’s collapse, he pursues six Stones to impose his idea of balance on all life.",
+    "debut": "Iron Man #55 (1973)",
+    "ties": "Gamora, Nebula, Ebony Maw",
+    "teams": "Black Order, armies of Titan",
+    "fact": "His comics obsession with Death differs from his film motivation.",
+    "arc": "A distant manipulator takes the field himself when his agents fail.",
+    "id": 11,
+    "films": [
+      6,
+      10,
+      11,
+      19,
+      22
+    ],
+    "role": "Villain",
+    "skills": "Cosmic engineering and long-term planning",
+    "strength": "Overwhelming endurance",
+    "weakness": "Overconfidence creates openings",
+    "stories": [
+      "The Thanos Quest",
+      "The Infinity Gauntlet"
+    ],
+    "scores": [
+      9,
+      10,
+      6,
+      10
+    ]
+  },
+  {
+    "name": "Deadpool",
+    "real": "Wade Wilson",
+    "group": "Mutants & mercenaries",
+    "powers": "Regeneration, swordplay and fourth wall breaks",
+    "origin": "A mercenary seeking cancer treatment survives a brutal experiment that activates his healing ability.",
+    "debut": "New Mutants #98 (1991)",
+    "ties": "Vanessa, Cable, Wolverine",
+    "teams": "X-Force, Mercs for Money (comics)",
+    "fact": "He addresses readers and viewers directly.",
+    "arc": "Wade’s desire to matter turns into a fight to save his whole reality.",
+    "id": 12,
+    "films": [
+      34
+    ],
+    "role": "Antihero",
+    "skills": "Swordsmanship and marksmanship",
+    "strength": "Recovers from catastrophic injury",
+    "weakness": "Impulsiveness undermines plans",
+    "stories": [
+      "The Good, the Bad and the Ugly",
+      "Dead Presidents"
+    ],
+    "scores": [
+      5,
+      5,
+      5,
+      9
+    ]
+  },
+  {
+    "name": "Wolverine",
+    "real": "James Howlett / Logan",
+    "group": "Mutants & mercenaries",
+    "powers": "Healing, heightened senses and retractable claws",
+    "origin": "A mutant born with bone claws survives the Weapon X programme, which bonds adamantium to his skeleton.",
+    "debut": "Incredible Hulk #180 (1974, cameo), #181 (full)",
+    "ties": "Charles Xavier, Laura, Deadpool",
+    "teams": "X-Men, X-Force",
+    "fact": "His claws predate the metal in his bones.",
+    "arc": "A guilt-ridden variant finds a second chance when Wade asks him for help.",
+    "id": 13,
+    "films": [
+      34
+    ],
+    "role": "Hero",
+    "skills": "Tracking and close combat",
+    "strength": "Heightened senses and rapid healing",
+    "weakness": "Adamantium skeleton is vulnerable to magnetism",
+    "stories": [
+      "Weapon X",
+      "Old Man Logan"
+    ],
+    "scores": [
+      6,
+      5,
+      6,
+      9
+    ]
+  },
+  {
+    "name": "Captain Marvel",
+    "real": "Carol Danvers",
+    "group": "Avengers",
+    "powers": "Flight, photon blasts and enhanced strength",
+    "origin": "A test pilot absorbs energy from an experimental engine. Years later, fragments of a buried past lead her back to Earth and the truth about her Kree commanders.",
+    "debut": "Marvel Super-Heroes #13 (1968) as Carol; Avenging Spider-Man #9 (2012) as Captain Marvel",
+    "ties": "Maria Rambeau, Nick Fury",
+    "teams": "Avengers, Alpha Flight (comics)",
+    "fact": "Carol also fought under the names Ms. Marvel and Binary.",
+    "arc": "She breaks from the Kree and helps displaced Skrulls find safety.",
+    "films": [
+      21,
+      22,
+      25,
+      33
+    ],
+    "id": 14,
+    "role": "Hero",
+    "skills": "Aerial combat and energy absorption",
+    "strength": "Interception at extreme speed",
+    "weakness": "Excess energy can overload her control",
+    "stories": [
+      "Higher, Further, Faster, More",
+      "The Life of Captain Marvel"
+    ],
+    "scores": [
+      7,
+      9,
+      9,
+      9
+    ],
+    "portraitSource": "https://upload.wikimedia.org/wikipedia/en/f/f1/Brie_Larson_as_Carol_Danvers.jpeg",
+    "position": "Orbital response",
+    "achievement": "Rescued Stark and Nebula and destroyed Thanos’s flagship."
+  },
+  {
+    "name": "Ant-Man",
+    "real": "Scott Lang",
+    "group": "Avengers",
+    "powers": "Size alteration and communication with ants",
+    "origin": "A former burglar steals a strange suit from Hank Pym. Learning to shrink gives Scott a second chance to be there for his daughter Cassie.",
+    "debut": "Avengers #181 (1979) as Scott; Marvel Premiere #47 (1979) as Ant-Man",
+    "ties": "Cassie Lang, Hope van Dyne",
+    "teams": "Avengers, Fantastic Four (comics)",
+    "fact": "Hank Pym wore the Ant-Man helmet before Scott.",
+    "arc": "His experience in the Quantum Realm gives the Avengers a way to revisit the past.",
+    "films": [
+      12,
+      13,
+      20,
+      22,
+      31
+    ],
+    "id": 15,
+    "role": "Hero",
+    "skills": "Electronics and infiltration",
+    "strength": "Can bypass physical defences",
+    "weakness": "Relies on Pym particles and suit integrity",
+    "stories": [
+      "To Steal an Ant-Man!",
+      "Astonishing Ant-Man"
+    ],
+    "scores": [
+      8,
+      7,
+      5,
+      6
+    ],
+    "portraitSource": "https://upload.wikimedia.org/wikipedia/en/3/38/Ant-Man_%28Scott_Lang%29.jpg",
+    "position": "Quantum specialist",
+    "achievement": "Proposed using the Quantum Realm for time travel and rescued trapped teammates at the compound."
+  },
+  {
+    "name": "Shang-Chi",
+    "real": "Xu Shang-Chi",
+    "group": "Allies",
+    "powers": "Martial arts and the energy of the Ten Rings",
+    "origin": "Raised by Wenwu as an assassin, Shang-Chi flees to San Francisco. An attack on a city bus pulls him back into his family’s fight over Ta Lo.",
+    "debut": "Special Marvel Edition #15 (1973)",
+    "ties": "Xialing, Katy Chen",
+    "teams": "Avengers (comics), Five Weapons Society (comics)",
+    "fact": "His first comic series was renamed Master of Kung Fu with issue 17.",
+    "arc": "He combines his parents’ fighting styles and inherits the rings.",
+    "films": [
+      25
+    ],
+    "id": 16,
+    "role": "Hero",
+    "skills": "Redirecting momentum and pressure-point strikes",
+    "strength": "Adapts to unfamiliar fighting styles",
+    "weakness": "Limited reach without the rings",
+    "stories": [
+      "Brothers & Sisters",
+      "Shang-Chi vs. the Marvel Universe"
+    ],
+    "scores": [
+      7,
+      5,
+      6,
+      5
+    ],
+    "portraitSource": "https://upload.wikimedia.org/wikipedia/en/d/de/Simu_Liu_as_Shang-Chi.jpg"
+  },
+  {
+    "name": "Falcon",
+    "real": "Sam Wilson",
+    "group": "Avengers",
+    "powers": "Wing-assisted flight and shield combat",
+    "origin": "An Air Force veteran who counsels other veterans joins Steve Rogers on a mission against HYDRA. His rescue training shapes his approach to carrying the shield.",
+    "debut": "Captain America #117 (1969)",
+    "ties": "Steve Rogers, Bucky Barnes",
+    "teams": "Avengers, S.H.I.E.L.D. (comics)",
+    "fact": "Redwing is a living falcon in the comics and a drone in the MCU.",
+    "arc": "Sam takes up the mantle of Captain America.",
+    "films": [
+      9,
+      11,
+      12,
+      13,
+      19,
+      22,
+      35
+    ],
+    "id": 17,
+    "role": "Hero",
+    "skills": "Aerial rescue and reconnaissance",
+    "strength": "Coordinates allies across difficult terrain",
+    "weakness": "Damaged wings limit mobility",
+    "stories": [
+      "Sam Wilson: Captain America",
+      "Symbol of Truth"
+    ],
+    "scores": [
+      7,
+      3,
+      7,
+      4
+    ],
+    "portrait": "./art/h17.png",
+    "alias": "Captain America",
+    "portraitSource": "https://upload.wikimedia.org/wikipedia/en/9/9e/Falcon_%28Samuel_Thomas_%22Sam%22_Wilson%29.png",
+    "position": "Aerial reconnaissance",
+    "achievement": "Helped rescue Wanda and Vision in Edinburgh."
+  },
+  {
+    "name": "Star-Lord",
+    "real": "Peter Quill",
+    "group": "Guardians",
+    "powers": "Jet-assisted flight and precision shooting",
+    "origin": "Taken from Earth as a boy, Peter grows up among the Ravagers. A stolen orb brings him together with a group of outlaws who become his family.",
+    "debut": "Marvel Preview #4 (1976)",
+    "ties": "Gamora, Yondu",
+    "teams": "Guardians of the Galaxy, Ravagers",
+    "fact": "Peter’s comic father is J’son of Spartax, while the films use Ego.",
+    "arc": "He gives up celestial power to save his friends.",
+    "films": [
+      10,
+      15,
+      19,
+      22,
+      29,
+      32
+    ],
+    "id": 18,
+    "role": "Hero",
+    "skills": "Space navigation and dual blasters",
+    "strength": "Improvises under pressure",
+    "weakness": "Emotion can override tactics",
+    "stories": [
+      "Annihilation: Conquest – Star-Lord",
+      "The Thanos Imperative"
+    ],
+    "scores": [
+      7,
+      4,
+      6,
+      5
+    ],
+    "portraitSource": "https://upload.wikimedia.org/wikipedia/en/b/b2/Chris_Pratt_as_Peter_Quill.jpeg"
+  },
+  {
+    "name": "Baron Zemo",
+    "real": "Helmut Zemo",
+    "group": "Rivals",
+    "powers": "Intelligence operations and strategic deception",
+    "origin": "After losing his family in Sokovia, a former intelligence officer targets the Avengers by uncovering a secret from the Winter Soldier’s past.",
+    "debut": "Captain America #168 (1973) as the Phoenix",
+    "ties": "Bucky Barnes, T’Chaka",
+    "teams": "Masters of Evil (comics), Thunderbolts (comics)",
+    "fact": "He led the original Thunderbolts as Citizen V.",
+    "arc": "His plan fractures the Avengers without matching their powers.",
+    "films": [
+      13
+    ],
+    "id": 19,
+    "role": "Villain",
+    "skills": "Cryptography and psychological manipulation",
+    "strength": "Exploits fractures between allies",
+    "weakness": "Physically outmatched in direct combat",
+    "stories": [
+      "Under Siege",
+      "Thunderbolts: Justice, Like Lightning"
+    ],
+    "scores": [
+      9,
+      3,
+      4,
+      4
+    ],
+    "portraitSource": "https://upload.wikimedia.org/wikipedia/en/c/c1/Helmut_Zemo.jpg"
+  },
+  {
+    "name": "Vision",
+    "real": "Vision",
+    "powers": "Density control, flight and energy projection",
+    "origin": "The Avengers recover a synthetic body from Ultron. Stark and Banner integrate JARVIS, and Thor supplies the charge that brings Vision to life.",
+    "debut": "Avengers #57 (1968)",
+    "ties": "Wanda Maximoff, Tony Stark",
+    "fact": "Vision can lift Mjolnir.",
+    "arc": "He chooses humanity over Ultron and later asks Wanda to destroy the Mind Stone.",
+    "films": [
+      11,
+      13,
+      19
+    ],
+    "skills": "Phasing and machine interfacing",
+    "strength": "Can move through solid barriers",
+    "weakness": "A damaged body can interrupt phasing",
+    "stories": [
+      "Even an Android Can Cry!",
+      "The Vision: Little Worse Than a Man"
+    ],
+    "scores": [
+      9,
+      8,
+      8,
+      9
+    ],
+    "id": 20,
+    "role": "Hero",
+    "group": "Avengers",
+    "teams": "Avengers, West Coast Avengers (comics)",
+    "portraitSource": "https://upload.wikimedia.org/wikipedia/en/3/3d/Vision_%28Marvel_Comics%29.png",
+    "portrait": "./art/h20.png",
+    "position": "Synthetic intelligence",
+    "achievement": "Cut Ultron off from the internet in Sokovia."
+  },
+  {
+    "name": "War Machine",
+    "real": "James Rhodes",
+    "powers": "Armoured flight and heavy weapons",
+    "origin": "An Air Force officer and longtime friend of Tony Stark, Rhodes takes a suit into military service and becomes War Machine.",
+    "debut": "Iron Man #118 (1979) as James Rhodes",
+    "ties": "Tony Stark, Sam Wilson",
+    "fact": "Rhodes also flew under the Iron Patriot identity.",
+    "arc": "After his injury in Germany, Rhodes learns to walk with powered braces and returns to combat.",
+    "films": [
+      1,
+      3,
+      7,
+      11,
+      13,
+      19,
+      21,
+      22
+    ],
+    "skills": "Combat aviation and aerial reconnaissance",
+    "strength": "Provides sustained air cover",
+    "weakness": "Depends on armour integrity and ammunition",
+    "stories": [
+      "War Machine: Iron Heart",
+      "Iron Man: The Iron Age"
+    ],
+    "scores": [
+      7,
+      8,
+      7,
+      8
+    ],
+    "id": 21,
+    "role": "Hero",
+    "group": "Avengers",
+    "teams": "Avengers, West Coast Avengers (comics)",
+    "portraitSource": "https://upload.wikimedia.org/wikipedia/en/b/b7/Terrence_Howard_and_Don_Cheadle_as_James_Rhodes.jpg",
+    "position": "Air support",
+    "achievement": "Protected evacuation craft over Sokovia and recovered the Power Stone with Nebula."
+  }
+]

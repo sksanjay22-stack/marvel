@@ -1,0 +1,140 @@
+{
+  "teams": [
+    [
+      "Founding six",
+      "2012",
+      "Fury brings six independent fighters together to close the portal over Manhattan.",
+      [0, 1, 2, 3, 4, 5]
+    ],
+    [
+      "New Avengers",
+      "2015",
+      "At the new compound, Rogers and Romanoff train four recruits after Sokovia.",
+      [1, 4, 9, 17, 20, 21]
+    ],
+    [
+      "Fugitive unit",
+      "2018",
+      "After the Accords split the team, Rogers, Romanoff and Wilson operate off the grid and rescue Vision and Wanda in Edinburgh.",
+      [1, 4, 17]
+    ],
+    [
+      "Time Heist",
+      "2023",
+      "The surviving Avengers and their allies split into smaller teams to recover six Stones from the past. This selection covers the archived Avengers on the operation.",
+      [0, 1, 2, 3, 4, 5, 15, 21]
+    ]
+  ],
+  "battles": [
+    [
+      "New York",
+      "2012",
+      "Loki opens a portal above Stark Tower. While the team contains the Chitauri, Stark redirects a missile through the opening and Romanoff seals it.",
+      "The world sees the Avengers fight as a team. Salvaged alien technology remains on Earth.",
+      6,
+      [0, 1, 2, 3, 4, 5]
+    ],
+    [
+      "Sokovia",
+      "2015",
+      "Ultron lifts a city into the sky. The team holds the central mechanism while evacuation craft collect civilians.",
+      "The city is destroyed. The casualties fuel demands for international oversight.",
+      11,
+      [0, 1, 2, 3, 4, 5, 9, 20, 21]
+    ],
+    [
+      "Leipzig airport",
+      "2016",
+      "Two factions collide over the Sokovia Accords and the pursuit of Bucky Barnes. Lang turns giant to clear a path for Rogers.",
+      "Rhodes suffers a spinal injury. Several of Rogers’ allies end up in the Raft.",
+      13,
+      [0, 1, 4, 5, 6, 8, 9, 15, 17, 20, 21]
+    ],
+    [
+      "Wakanda",
+      "2018",
+      "The defenders open a gap in the shield to draw the Outriders away from Vision as Shuri tries to remove the Mind Stone.",
+      "Thanos takes the final Stone and erases half of all life.",
+      19,
+      [1, 2, 3, 4, 8, 9, 17, 20, 21]
+    ],
+    [
+      "Avengers Compound",
+      "2023",
+      "After Banner restores the vanished, a past version of Thanos attacks. Reinforcements arrive through portals to defend the Stones.",
+      "Stark sacrifices himself to defeat Thanos and his army. The surviving heroes face a new era.",
+      22,
+      [0, 1, 2, 3, 5, 6, 7, 8, 9, 14, 15, 17, 18, 21]
+    ]
+  ],
+  "events": [
+    [
+      "2012",
+      "Assembly",
+      "The Battle of New York turns Fury’s initiative into a working team.",
+      "battles",
+      0
+    ],
+    [
+      "2015",
+      "New guard",
+      "Stark steps back and the Avengers move to a training facility in upstate New York.",
+      "teams",
+      1
+    ],
+    [
+      "2016",
+      "Civil War",
+      "The Accords divide command between oversight and independence.",
+      "battles",
+      2
+    ],
+    [
+      "2018",
+      "The Snap",
+      "The fall of Vision ends the fight for the Stones. Half of all life disappears.",
+      "battles",
+      3
+    ],
+    [
+      "2023",
+      "Time Heist",
+      "Lang’s return from the Quantum Realm offers a route into the past.",
+      "teams",
+      3
+    ],
+    [
+      "2023",
+      "Endgame",
+      "The restored heroes reunite for a final stand at the compound.",
+      "battles",
+      4
+    ]
+  ],
+  "missions": [
+    [
+      "Glass Horizon",
+      "Critical",
+      "Manhattan • East River",
+      "An unstable fracture above the river repeats the same ninety seconds. Rescue crews cannot cross the loop.",
+      "Map the boundary with Vision, lift trapped ferries clear and seal the fracture before the next pulse.",
+      [20, 2, 0]
+    ],
+    [
+      "Silent Relay",
+      "High",
+      "North Atlantic • Station 08",
+      "An abandoned weather station transmits a forged Avengers distress signal. Two rescue aircraft have lost contact.",
+      "Locate the crews, confirm the beacon’s origin and escort both aircraft home.",
+      [4, 17, 21]
+    ],
+    [
+      "Ember Archive",
+      "Moderate",
+      "Sokovia • Recovery zone",
+      "A museum team finds a dormant Ultron fragment beneath a relief depot. Its memory core is warming.",
+      "Evacuate the depot, isolate the fragment and recover the relief records without powering the core.",
+      [1, 15, 3]
+    ]
+  ]
+}

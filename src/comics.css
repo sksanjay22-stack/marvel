@@ -1,0 +1,184 @@
+.inner:has(.ink) {
+  padding-top: 28px;
+}
+.printHead {
+  padding: clamp(24px, 4vw, 64px);
+  background:
+    linear-gradient(98deg, #11090afc 38%, #36060830),
+    radial-gradient(#0008 1px, transparent 1.5px) 0 0/5px 5px,
+    var(--b14) center 30% / cover;
+  border-bottom: 3px solid #f02836;
+}
+.printHead h1 {
+  font-size: clamp(50px, 7vw, 110px);
+  line-height: 0.95;
+  margin: 18px 0;
+}
+.printHead progress {
+  accent-color: #ff3548;
+  height: 7px;
+  width: min(330px, 100%);
+}
+.inkPaths,
+.inkActions,
+.inkLinks {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 22px 0;
+}
+.inkPaths button,
+.inkLinks a,
+.inkActions button {
+  border: 1px solid #ffffff26;
+  padding: 12px;
+  font-size: 13px;
+  min-height: 44px;
+  gap: 6px;
+}
+.inkPaths [aria-pressed="true"],
+.inkActions [aria-pressed="true"] {
+  background: #bf1222;
+  color: white;
+}
+.shelves {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+.shelves article {
+  border: 1px solid #ffffff22;
+  background: #121317;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.25s;
+}
+.shelves article:is(:hover, :focus-within) {
+  border-color: #ff3946;
+}
+.shelves article > a {
+  display: block;
+  flex: 1;
+}
+.inkArt {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.15;
+  background: #22191d;
+}
+.inkArt img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  filter: saturate(0.74) contrast(1.12);
+}
+.inkArt:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(transparent 51%, #050508cc),
+    radial-gradient(#0005 1px, transparent 1px) 0 0/4px 4px;
+}
+.inkArt b,
+.inkArt span {
+  position: absolute;
+  z-index: 1;
+  color: white;
+  font: 700 14px monospace;
+  background: #d81727;
+  padding: 7px 12px;
+  top: 0;
+  left: 0;
+}
+.inkArt span {
+  top: auto;
+  bottom: 12px;
+  left: 14px;
+  background: #070709;
+  transform: skew(-6deg);
+  text-transform: uppercase;
+}
+.shelves h3 {
+  margin: 20px 16px 8px;
+  font-size: 28px;
+}
+.shelves p {
+  margin: 0 16px;
+  font-size: 14px;
+}
+.shelves .inkActions {
+  margin: 16px;
+  gap: 6px;
+}
+.inkActions button {
+  flex: 1;
+  justify-content: center;
+  padding: 8px;
+}
+.folio {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  gap: 5%;
+  margin: 40px 0 64px;
+}
+.folio .inkArt {
+  aspect-ratio: 4/5;
+  border: 1px solid #ffffff35;
+}
+.folio h2 {
+  font-size: clamp(38px, 4.6vw, 78px);
+  margin-bottom: 18px;
+}
+.issue {
+  background: #18191c;
+  border-left: 3px solid #ed2433;
+  padding: 20px;
+}
+.issue h3 {
+  margin: 12px 0 18px;
+}
+.issue a,
+.folio small {
+  color: #ff6872;
+}
+.story {
+  margin: 10px 0;
+  justify-content: space-between;
+}
+@media (max-width: 760px) {
+  .folio {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .folio .inkArt {
+    aspect-ratio: 1.4;
+  }
+  .inkPaths {
+    gap: 6px;
+  }
+  .inkPaths button {
+    padding: 8px;
+  }
+  .printHead {
+    background-position: 65% center;
+  }
+  .printHead h1 {
+    max-width: 7ch;
+  }
+  .ink .filters select {
+    flex: 1;
+    min-width: 135px;
+  }
+  .ink .filters label {
+    width: 100%;
+  }
+  .ink .categories {
+    gap: 10px;
+  }
+  .ink .categories small {
+    letter-spacing: 0;
+  }
+}

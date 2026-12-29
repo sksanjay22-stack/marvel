@@ -1,0 +1,336 @@
+{
+  "teams": [
+    [
+      "Original six",
+      "Nick Fury’s initiative brings six specialists together in 2012. They close the wormhole above New York and prove Earth can defend itself against an alien army.",
+      "Iron Man, Captain America, Thor, Hulk, Black Widow and Hawkeye",
+      6
+    ],
+    [
+      "The compound era",
+      "After the battle of Sokovia, Steve and Natasha train a new lineup. The Sokovia Accords soon split the team over who should control its missions.",
+      "Captain America, Black Widow, Falcon, War Machine, Vision and Scarlet Witch",
+      11
+    ],
+    [
+      "The final assembly",
+      "Five years after the Snap, the survivors retrieve Stones from the past. Bruce restores the missing and the returning heroes rally at the ruined compound.",
+      "The surviving Avengers, Wakandans, sorcerers, Guardians and their allies",
+      22
+    ],
+    [
+      "New Avengers",
+      "After a mission designed to eliminate them, a group of former operatives saves New York by helping Bob face his trauma. Valentina announces a new name before they can object.",
+      "Yelena, Bucky, John Walker, Ghost, Red Guardian and Bob",
+      36
+    ]
+  ],
+  "comics": [
+    [
+      "What are Marvel Comics?",
+      "A shared world built by many writers and artists. Each numbered issue is one instalment. A run is a stretch by a creative team. A collected edition gathers several issues. Pick one route below and read the numbers in order."
+    ],
+    [
+      "01   •   Meet Spider-Man",
+      "Read Amazing Fantasy #15 (1962), then The Amazing Spider-Man (1963) #1–3. Watch Peter try to earn money, protect Aunt May and live with a choice he cannot undo. The third issue introduces Doctor Octopus."
+    ],
+    [
+      "02   •   Assemble the Avengers",
+      "Read Avengers (1963) #1, then #4. Loki brings Iron Man, Thor, Hulk, Ant-Man and Wasp together. Steve joins later. Compare this with the film, where Hawkeye and Black Widow are founders."
+    ],
+    [
+      "03   •   The Infinity Gauntlet",
+      "Start with The Infinity Gauntlet (1991) #1–6. For the hunt that comes before it, read Thanos Quest #1–2 first. The comic opens with Thanos already holding the Gems. Adam Warlock leads the response."
+    ],
+    [
+      "04   •   Civil War",
+      "Read Civil War (2006) #1–7. You can skip the tie-ins on a first pass. A disaster in Stamford prompts a registration law. In the film, the argument centres on international oversight of the Avengers."
+    ],
+    [
+      "05   •   Secret Wars",
+      "For a short route, read Secret Wars (2015) #1–9. Different Earths collide and Doctor Doom rules a patchwork world called Battleworld. For the long route, start with Jonathan Hickman’s Avengers (2012) and New Avengers (2013) runs. The 1984 series is a separate story."
+    ]
+  ],
+  "hub": [
+    [
+      "MCU, phases and sagas",
+      "The Marvel Cinematic Universe is a connected screen story. A phase groups releases. A saga spans several phases. Release order follows audiences, while story order follows events."
+    ],
+    [
+      "Six Infinity Stones",
+      "Space (blue) opens paths. Mind (yellow) influences thought. Reality (red) changes matter. Power (purple) releases energy. Time (green) rewinds moments. Soul (orange) has a terrible price on Vormir. Combined in a gauntlet, they can change life across the universe."
+    ],
+    [
+      "Multiverse and incursions",
+      "Imagine many versions of reality side by side. Their histories can differ by a single choice or an entire civilisation. An incursion is a collision between universes that can destroy one or both."
+    ],
+    [
+      "Variants and branches",
+      "A variant is another version of a person. A branch is a history that diverges. When Loki escapes with the Tesseract during the Avengers’ time heist, his story takes a different path."
+    ],
+    [
+      "TVA",
+      "The Time Variance Authority watches timelines from outside ordinary time. At first its agents remove branches they consider dangerous, a process called pruning. The Loki series asks who gets to make that decision."
+    ],
+    [
+      "Celestials",
+      "Ancient cosmic beings that shape worlds and life. In Eternals, the heroes discover that Earth is nurturing a new Celestial. Its birth would destroy their home."
+    ],
+    [
+      "Where powers come from",
+      "Steve received a serum. Wanda’s innate magic was amplified by a Stone. Logan has a mutation. Tony built his abilities into a suit. Natasha learned hers through training."
+    ],
+    [
+      "Hidden connections",
+      "Look at the replica shield on Tony’s workbench in Iron Man 2. Watch for the Ten Rings name in Tony’s first adventure and again in Shang-Chi. Listen to the final hammer strikes after Endgame for a reminder of the cave."
+    ]
+  ],
+  "quiz": [
+    [
+      "Which Stone is inside the Tesseract?",
+      [
+        "Mind",
+        "Space",
+        "Reality"
+      ],
+      1,
+      "Its portals carry people across vast distances."
+    ],
+    [
+      "Who joins the comic Avengers in issue #4?",
+      [
+        "Captain America",
+        "Thor",
+        "Wasp"
+      ],
+      0,
+      "The others helped found the team in issue #1."
+    ],
+    [
+      "Where does Scott get stranded during the Snap?",
+      [
+        "Asgard",
+        "Sakaar",
+        "Quantum Realm"
+      ],
+      2,
+      "His friends disappear before they can bring him back."
+    ],
+    [
+      "Which organisation initially prunes branches?",
+      [
+        "HYDRA",
+        "TVA",
+        "S.H.I.E.L.D."
+      ],
+      1,
+      "The Time Variance Authority monitors diverging histories."
+    ],
+    [
+      "What did Logan have before Weapon X?",
+      [
+        "Bone claws",
+        "Vibranium",
+        "An arc reactor"
+      ],
+      0,
+      "His mutation came before the adamantium coating."
+    ],
+    [
+      "Who restores the vanished in Endgame?",
+      [
+        "Tony Stark",
+        "Thor",
+        "Bruce Banner"
+      ],
+      2,
+      "Bruce uses the recovered Stones before the final battle."
+    ],
+    [
+      "Which object houses the Time Stone?",
+      [
+        "The Orb",
+        "Eye of Agamotto",
+        "Tesseract"
+      ],
+      1,
+      "Strange uses the Eye to manipulate time."
+    ],
+    [
+      "Which form does the Reality Stone first take?",
+      [
+        "Aether",
+        "Sceptre",
+        "Orb"
+      ],
+      0,
+      "Jane Foster encounters the Aether in Thor: The Dark World."
+    ],
+    [
+      "What is a collision between universes called?",
+      [
+        "A branch",
+        "Pruning",
+        "An incursion"
+      ],
+      2,
+      "An incursion threatens one or both realities."
+    ],
+    [
+      "Which group confronts Strange on Earth-838?",
+      [
+        "The Guardians",
+        "The Illuminati",
+        "The TVA"
+      ],
+      1,
+      "The Illuminati investigate the danger posed by visitors from other realities."
+    ],
+    [
+      "Which comic introduced Peter Parker?",
+      [
+        "Amazing Fantasy #15",
+        "Avengers #4",
+        "Fantastic Four #1"
+      ],
+      0,
+      "Peter first appeared in Amazing Fantasy in 1962."
+    ],
+    [
+      "Which film launched the MCU in 2008?",
+      [
+        "Thor",
+        "The Avengers",
+        "Iron Man"
+      ],
+      2,
+      "Tony Stark’s first film opened Phase One."
+    ]
+  ],
+  "links": [
+    [
+      [
+        "Movie library",
+        "Movies"
+      ],
+      [
+        "The Avengers",
+        "film/6"
+      ]
+    ],
+    [
+      [
+        "Explore the Stones",
+        "Knowledge/stones"
+      ],
+      [
+        "Infinity War",
+        "film/19"
+      ]
+    ],
+    [
+      [
+        "Multiverse map",
+        "Multiverse"
+      ],
+      [
+        "Earth-838",
+        "Multiverse/838"
+      ]
+    ],
+    [
+      [
+        "Loki",
+        "character/10"
+      ],
+      [
+        "Time Heist",
+        "Avengers/teams-4"
+      ]
+    ],
+    [
+      [
+        "The Void",
+        "Multiverse/void"
+      ],
+      [
+        "Deadpool & Wolverine",
+        "film/34"
+      ]
+    ],
+    [
+      [
+        "Eternals",
+        "film/26"
+      ]
+    ],
+    [
+      [
+        "Compare heroes",
+        "Compare"
+      ],
+      [
+        "Wolverine",
+        "character/13"
+      ]
+    ],
+    [
+      [
+        "Iron Man 2",
+        "film/3"
+      ],
+      [
+        "Shang-Chi",
+        "film/25"
+      ],
+      [
+        "Endgame",
+        "film/22"
+      ]
+    ]
+  ],
+  "stones": [
+    [
+      "Space",
+      "#46aaff",
+      "Tesseract",
+      "Opens portals between distant points. Loki uses the cube to bring the Chitauri into New York.",
+      6
+    ],
+    [
+      "Mind",
+      "#ffe068",
+      "Loki’s sceptre",
+      "Can influence thought. The gem later becomes part of Vision’s synthetic body.",
+      11
+    ],
+    [
+      "Reality",
+      "#ff344d",
+      "Aether",
+      "Alters matter. Unlike the other Stones, it first appears as a flowing substance that bonds with Jane Foster.",
+      8
+    ],
+    [
+      "Power",
+      "#be79ff",
+      "Orb",
+      "Releases destructive energy. The Guardians share its force to survive direct contact.",
+      10
+    ],
+    [
+      "Time",
+      "#4ae998",
+      "Eye of Agamotto",
+      "Manipulates the passage of time. Strange traps Dormammu in a repeating encounter.",
+      14
+    ],
+    [
+      "Soul",
+      "#ff943f",
+      "Vormir",
+      "The guardian demands the loss of someone the seeker loves. The price shapes two journeys to Vormir.",
+      19
+    ]
+  ]
+}

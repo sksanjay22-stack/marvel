@@ -1,0 +1,225 @@
+.inner:has(.knowledge) {
+  padding-top: 26px;
+}
+.study {
+  padding: clamp(24px, 4vw, 60px);
+  background:
+    linear-gradient(90deg, #0b0b11 2%, #08080ac9 42%, #08080a22),
+    var(--b15) center 32% / cover;
+  border: 1px solid #ffffff28;
+}
+.study h1 {
+  font-size: clamp(54px, 6vw, 100px);
+  line-height: 0.95;
+  margin: 16px 0;
+}
+.study p {
+  margin: 0;
+}
+.studyNav,
+.gems,
+.lore {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.studyNav {
+  background: #121318;
+  margin-bottom: 28px;
+}
+.studyNav a {
+  justify-content: center;
+  padding: 20px 4px;
+  border-bottom: 2px solid transparent;
+  font-weight: 600;
+}
+.studyNav [aria-current] {
+  border-color: #f02d40;
+  background: linear-gradient(transparent, #dc182526);
+}
+.studyNav [aria-current] svg,
+.lore small,
+.study small,
+.challenge small {
+  color: #ff6270;
+}
+.lore {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 12px;
+}
+.lore details,
+.challenge,
+.facet {
+  background: linear-gradient(125deg, #191a21, #101014);
+  border: 1px solid #ffffff1f;
+  padding: clamp(18px, 2vw, 30px);
+}
+.lore summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-weight: 600;
+  min-height: 30px;
+}
+.lore summary:after {
+  content: "+";
+  margin-left: auto;
+  font-size: 22px;
+  color: #ff4353;
+}
+.lore [open] summary:after {
+  content: "−";
+}
+.lore details:hover,
+.lore details[open] {
+  border-color: #ed344a;
+}
+.references,
+.scoreline,
+.facet {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+.references {
+  flex-wrap: wrap;
+  justify-content: start;
+}
+.references a,
+.facet a {
+  font-size: 14px;
+  gap: 4px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.gems {
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.gems button {
+  flex-direction: column;
+  padding: 23px 4px;
+  background: #131319;
+  border: 1px solid #ffffff17;
+}
+.gems button:is(:hover, [aria-pressed="true"]) {
+  border-color: var(--gem);
+  color: var(--gem);
+  background: radial-gradient(
+    ellipse at top,
+    color-mix(in srgb, var(--gem) 20%, transparent),
+    #101015
+  );
+}
+.gems i {
+  height: 48px;
+  width: 34px;
+  clip-path: polygon(50% 0, 95% 28%, 84% 80%, 50% 100%, 5% 70%, 12% 18%);
+  background: conic-gradient(
+    from 25deg,
+    #fff,
+    var(--gem) 15%,
+    #211525 16%,
+    var(--gem) 45%,
+    #ffffff 46%,
+    var(--gem) 54%,
+    #16161b 55%,
+    var(--gem) 80%,
+    #fff
+  );
+}
+.facet {
+  border-left: 3px solid var(--gem);
+  padding: 4%;
+}
+.facet small {
+  color: var(--gem);
+}
+.facet p {
+  max-width: 56ch;
+}
+.facet img {
+  width: 22%;
+  max-width: 190px;
+}
+.challenge {
+  max-width: 780px;
+  margin: auto;
+}
+.challenge progress {
+  width: 100%;
+  height: 7px;
+  accent-color: #ed2536;
+  margin: 15px 0;
+}
+.challenge h3 {
+  font-size: clamp(25px, 3vw, 42px);
+  margin: 15px 0 24px;
+  line-height: 1.1;
+}
+.option {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #ffffff30;
+  text-align: left;
+  margin: 10px 0;
+  background: #090a10;
+}
+.option:disabled {
+  color: #bfc2cc;
+  cursor: default;
+}
+.option.right {
+  color: #b2ffd4;
+  border-color: #52c78a;
+}
+.option.wrong {
+  color: #ff808d;
+  border-color: #d92333;
+}
+.option svg {
+  margin-left: auto;
+}
+.correction {
+  padding-top: 18px;
+  border-top: 1px solid #ffffff26;
+}
+@media (max-width: 760px) {
+  .lore {
+    grid-template-columns: 1fr;
+  }
+  .gems {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .studyNav a {
+    flex-direction: column;
+    text-align: center;
+    font-size: 12px;
+  }
+  .facet {
+    align-items: start;
+    padding: 18px;
+    flex-direction: column-reverse;
+  }
+  .facet img {
+    width: 88px;
+  }
+  .facet h2 {
+    margin: 14px 0;
+  }
+  .study h1 {
+    font-size: 13vw;
+  }
+  .study {
+    background-position: 65% center;
+  }
+  .scoreline {
+    font-size: 13px;
+    flex-wrap: wrap;
+  }
+  .knowledge .tools label {
+    width: 100%;
+  }
+}

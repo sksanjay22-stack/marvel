@@ -1,0 +1,235 @@
+.atlasEntry {
+  width: fit-content;
+  margin-bottom: 20px;
+}
+.inner:has(.atlas) {
+  padding-top: 38px;
+}
+.atlasTitle,
+.atlasTitle small,
+.atlasBar,
+.crossings {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.atlasTitle {
+  justify-content: space-between;
+}
+.atlasTitle small {
+  color: #ff5360;
+}
+.atlasTitle h1 {
+  margin: 10px 0;
+  font-size: clamp(40px, 5vw, 80px);
+}
+.atlasBar {
+  margin: 20px 0;
+  gap: 6px;
+}
+.atlasBar button,
+.crossings a {
+  padding: 12px 14px;
+  border: 1px solid #ffffff23;
+  background: #111217;
+  font-size: 14px;
+  min-height: 44px;
+}
+.atlasBar button[aria-pressed="true"] {
+  background: #cb1423;
+  color: white;
+}
+.atlasBar .swap {
+  margin-left: auto;
+}
+.mapGrid,
+.twins {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 18px;
+}
+.starfield,
+.reality {
+  border: 1px solid #ffffff26;
+  position: relative;
+  overflow: hidden;
+}
+.starfield {
+  min-height: 490px;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      ellipse at 46% 46%,
+      color-mix(in srgb, var(--accent) 14%, transparent),
+      transparent 54%
+    ),
+    radial-gradient(#cadbff88 0.7px, transparent 1px) 0 0/47px 67px,
+    radial-gradient(#fafaff66 0.6px, transparent 1px) 0 0/83px 39px,
+    #090b14;
+}
+.starfield svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #ffffff18;
+  stroke-width: 0.16;
+}
+.starfield path {
+  stroke: #78859f;
+  stroke-dasharray: 1 1;
+}
+.starfield .lit {
+  stroke: var(--accent);
+  stroke-width: 0.3;
+  animation: trace 20s linear infinite;
+}
+@keyframes trace {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+.starfield a {
+  position: absolute;
+  transform: translate(-50%, -35%);
+  flex-direction: column;
+  gap: 9px;
+  font: 600 12px monospace;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow: 0 2px 4px black;
+}
+.starfield i {
+  height: 34px;
+  width: 34px;
+  background: radial-gradient(
+    circle at 33% 24%,
+    white,
+    var(--tone) 19%,
+    #070818 73%
+  );
+  border-radius: 50%;
+  box-shadow: 0 0 22px color-mix(in srgb, var(--tone) 50%, transparent);
+  transition: box-shadow 0.3s;
+}
+.starfield a:is(:hover, [aria-current]) {
+  color: var(--tone);
+}
+.starfield a:is(:hover, [aria-current]) i {
+  outline: 1px solid var(--tone);
+  outline-offset: 5px;
+  box-shadow: 0 0 36px var(--tone);
+}
+.starfield small {
+  position: absolute;
+  bottom: 14px;
+  left: 16px;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+.reality {
+  padding: clamp(20px, 2.3vw, 40px);
+  background: linear-gradient(135deg, #1a1b23, #09090e);
+  border-top: 2px solid var(--tone, #ff475a);
+}
+.reality small,
+.reality strong {
+  color: var(--tone, #fff);
+}
+.reality h2 {
+  font-size: clamp(38px, 4vw, 64px);
+  margin: 16px 0;
+}
+.reality summary {
+  font-size: 14px;
+}
+.reality details {
+  padding: 18px 0;
+  border-block: 1px solid #ffffff22;
+}
+.crossings {
+  margin-top: 18px;
+  gap: 6px;
+}
+.crossings a {
+  font-size: 13px;
+  gap: 5px;
+  padding: 9px;
+}
+.atlas h3 {
+  margin: 36px 0 18px;
+}
+.screenLinks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(255px, 100%), 1fr));
+  gap: 12px;
+}
+.screenLinks a {
+  background: #121318;
+  font-weight: 600;
+  padding-right: 12px;
+}
+.screenLinks img {
+  width: 72px;
+}
+.screenLinks small {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+.twins {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.twins select {
+  width: 100%;
+  margin-bottom: 12px;
+}
+.reality .btn {
+  margin-top: 14px;
+}
+@media (max-width: 1050px) {
+  .mapGrid {
+    grid-template-columns: 1fr;
+  }
+  .starfield {
+    min-height: 440px;
+  }
+  .atlasBar .swap {
+    margin-left: 0;
+  }
+}
+@media (max-width: 650px) {
+  .twins {
+    grid-template-columns: 1fr;
+  }
+  .starfield a {
+    font-size: 10px;
+    white-space: normal;
+    width: 78px;
+  }
+  .starfield i {
+    height: 26px;
+    width: 26px;
+  }
+  .starfield {
+    min-height: 395px;
+  }
+  .atlasBar button {
+    flex: auto;
+    justify-content: center;
+    font-size: 12px;
+    padding: 9px;
+    gap: 6px;
+  }
+  .starfield small {
+    font-size: 9px;
+  }
+  .atlasTitle > a {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .starfield .lit {
+    animation: none;
+  }
+}

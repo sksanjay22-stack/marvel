@@ -1,0 +1,632 @@
+[
+  {
+    "date": "2008-05-02",
+    "cast": "Tony Stark, Pepper Potts, Obadiah Stane",
+    "synopsis": "A weapons maker comes home from captivity with a new invention and a new conscience.",
+    "event": "Stark shuts down weapons production and publicly reveals his identity.",
+    "credits": "Nick Fury visits Tony to introduce the Avengers Initiative.",
+    "id": 1,
+    "name": "Iron Man",
+    "phase": 1,
+    "order": 2,
+    "related": [
+      3,
+      6
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2008-06-13",
+    "cast": "Bruce Banner, Betty Ross, Emil Blonsky",
+    "synopsis": "Banner searches for a cure while the military tries to turn his condition into a weapon.",
+    "event": "Hulk protects Harlem from the Abomination.",
+    "credits": "Just before the credits, Stark tells Ross about a team being assembled.",
+    "id": 2,
+    "name": "The Incredible Hulk",
+    "phase": 1,
+    "order": 4,
+    "related": [
+      6,
+      35
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2010-05-07",
+    "cast": "Tony Stark, James Rhodes, Natasha Romanoff",
+    "synopsis": "Tony faces a rival inventor while his reactor slowly poisons him.",
+    "event": "Rhodes becomes War Machine and Natasha reveals her mission.",
+    "credits": "Coulson finds a hammer in New Mexico, introducing Thor’s arrival.",
+    "id": 3,
+    "name": "Iron Man 2",
+    "phase": 1,
+    "order": 3,
+    "related": [
+      4,
+      6
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2011-05-06",
+    "cast": "Thor, Loki, Jane Foster",
+    "synopsis": "A prince stripped of power must prove himself in a small desert town.",
+    "event": "Thor sacrifices his safety for others and regains Mjolnir.",
+    "credits": "Fury shows Selvig the Tesseract while Loki quietly influences him.",
+    "id": 4,
+    "name": "Thor",
+    "phase": 1,
+    "order": 5,
+    "related": [
+      6,
+      8
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2011-07-22",
+    "cast": "Steve Rogers, Peggy Carter, Bucky Barnes",
+    "synopsis": "A Brooklyn volunteer fights HYDRA in World War II.",
+    "event": "Steve crashes a plane into ice and awakens in modern New York.",
+    "credits": "Fury offers Steve a mission before an Avengers preview.",
+    "id": 5,
+    "name": "Captain America: The First Avenger",
+    "phase": 1,
+    "order": 0,
+    "related": [
+      6,
+      9
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2012-05-04",
+    "cast": "Iron Man, Captain America, Thor, Hulk, Black Widow, Hawkeye",
+    "synopsis": "Loki opens a gateway over Manhattan, forcing six very different people to work together.",
+    "event": "The team closes the portal and stops the Chitauri invasion.",
+    "credits": "Thanos appears behind the invasion. The team later eats shawarma in exhausted silence.",
+    "id": 6,
+    "name": "The Avengers",
+    "phase": 1,
+    "order": 6,
+    "related": [
+      11,
+      19
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2013-05-03",
+    "cast": "Tony Stark, Pepper Potts, Aldrich Killian",
+    "synopsis": "Haunted by New York, Tony investigates explosions linked to a televised threat.",
+    "event": "The Mandarin persona is exposed as a performance by Trevor Slattery.",
+    "credits": "Tony has been recounting his troubles to a sleepy Bruce Banner.",
+    "id": 7,
+    "name": "Iron Man 3",
+    "phase": 2,
+    "order": 8,
+    "related": [
+      11,
+      25
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2013-11-08",
+    "cast": "Thor, Jane Foster, Loki",
+    "synopsis": "An ancient substance binds to Jane as the Dark Elves prepare to strike.",
+    "event": "The Aether is recovered during the convergence of realms.",
+    "credits": "Asgard entrusts the Aether to the Collector. Thor returns to Jane.",
+    "id": 8,
+    "name": "Thor: The Dark World",
+    "phase": 2,
+    "order": 7,
+    "related": [
+      10,
+      17
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2014-04-04",
+    "cast": "Steve Rogers, Natasha Romanoff, Sam Wilson",
+    "synopsis": "A conspiracy inside S.H.I.E.L.D. pits Steve against a familiar assassin.",
+    "event": "HYDRA falls into the open and Steve recognises Bucky.",
+    "credits": "Strucker holds the Maximoff twins. Bucky investigates his own past at a museum.",
+    "id": 9,
+    "name": "Captain America: The Winter Soldier",
+    "phase": 2,
+    "order": 9,
+    "related": [
+      11,
+      13
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2014-08-01",
+    "cast": "Peter Quill, Gamora, Rocket, Groot, Drax",
+    "synopsis": "Five outlaws chase an orb coveted by Ronan.",
+    "event": "Together they survive the Power Stone and save Xandar.",
+    "credits": "Baby Groot dances and the Collector shares the wreckage of his collection with Howard the Duck.",
+    "id": 10,
+    "name": "Guardians of the Galaxy",
+    "phase": 2,
+    "order": 10,
+    "related": [
+      15,
+      19
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2015-05-01",
+    "cast": "Tony Stark, Steve Rogers, Wanda Maximoff, Vision",
+    "synopsis": "An artificial peacekeeper decides humanity stands in the way of peace.",
+    "event": "Vision awakens and Sokovia falls during the evacuation.",
+    "credits": "Thanos picks up a gauntlet and commits to collecting the Stones himself.",
+    "id": 11,
+    "name": "Avengers: Age of Ultron",
+    "phase": 2,
+    "order": 12,
+    "related": [
+      13,
+      19
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2015-07-17",
+    "cast": "Scott Lang, Hank Pym, Hope van Dyne",
+    "synopsis": "A burglar learns to shrink for a heist with extraordinary stakes.",
+    "event": "Scott survives a trip into the Quantum Realm.",
+    "credits": "Hope sees her Wasp suit. Sam knows someone who can help Steve and Bucky.",
+    "id": 12,
+    "name": "Ant-Man",
+    "phase": 2,
+    "order": 13,
+    "related": [
+      13,
+      20
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2016-05-06",
+    "cast": "Steve Rogers, Tony Stark, Bucky Barnes",
+    "synopsis": "A demand for government oversight divides the Avengers.",
+    "event": "An airport clash splits the team and Zemo reveals how Tony’s parents died.",
+    "credits": "Bucky seeks sanctuary in Wakanda and Peter explores a new gadget.",
+    "id": 13,
+    "name": "Captain America: Civil War",
+    "phase": 3,
+    "order": 14,
+    "related": [
+      16,
+      18,
+      24
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2016-11-04",
+    "cast": "Stephen Strange, Wong, Mordo",
+    "synopsis": "A surgeon travels to Nepal and discovers a war fought across dimensions.",
+    "event": "Strange traps Dormammu in a repeating moment.",
+    "credits": "Strange offers to help Thor find Odin. Mordo begins taking magic from others.",
+    "id": 14,
+    "name": "Doctor Strange",
+    "phase": 3,
+    "order": 18,
+    "related": [
+      17,
+      28
+    ],
+    "avengers": false,
+    "multi": true
+  },
+  {
+    "date": "2017-05-05",
+    "cast": "Peter Quill, Ego, Yondu, Nebula",
+    "synopsis": "Peter finally meets his father and learns the cost of a cosmic inheritance.",
+    "event": "Yondu saves Peter from Ego’s destruction.",
+    "credits": "Five tags include a new Ravager alliance, teenage Groot, Kraglin’s arrow mishap, Stan Lee with Watchers and the creation of Adam.",
+    "id": 15,
+    "name": "Guardians of the Galaxy Vol. 2",
+    "phase": 3,
+    "order": 11,
+    "related": [
+      19,
+      32
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2017-07-07",
+    "cast": "Peter Parker, Adrian Toomes, Tony Stark",
+    "synopsis": "Peter tries to earn a place among the Avengers while tracking stolen alien technology.",
+    "event": "He saves Toomes and turns down a full-time offer.",
+    "credits": "Toomes protects Peter’s secret in prison. Steve delivers a joke about patience.",
+    "id": 16,
+    "name": "Spider-Man: Homecoming",
+    "phase": 3,
+    "order": 17,
+    "related": [
+      19,
+      23
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2017-11-03",
+    "cast": "Thor, Valkyrie, Loki, Hulk",
+    "synopsis": "Stranded on Sakaar, Thor races home to stop Hela.",
+    "event": "Asgard is destroyed so its people can escape.",
+    "credits": "A huge ship blocks the refugees. The Grandmaster tries to negotiate with rebels.",
+    "id": 17,
+    "name": "Thor: Ragnarok",
+    "phase": 3,
+    "order": 19,
+    "related": [
+      19,
+      29
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2018-02-16",
+    "cast": "T’Challa, Nakia, Erik Killmonger",
+    "synopsis": "Wakanda’s new king confronts a challenger shaped by his father’s choices.",
+    "event": "T’Challa changes his nation’s isolationist policy.",
+    "credits": "The king addresses the UN and Bucky wakes up in Wakanda.",
+    "id": 18,
+    "name": "Black Panther",
+    "phase": 3,
+    "order": 16,
+    "related": [
+      19,
+      30
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2018-04-27",
+    "cast": "Thanos, Thor, Tony Stark, Gamora",
+    "synopsis": "The Avengers and Guardians fight on multiple worlds to stop a cosmic collector.",
+    "event": "Thanos completes the Gauntlet and erases half of all life.",
+    "credits": "Fury activates a pager before vanishing. Its symbol points to Carol Danvers.",
+    "id": 19,
+    "name": "Avengers: Infinity War",
+    "phase": 3,
+    "order": 21,
+    "related": [
+      21,
+      22
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2018-07-06",
+    "cast": "Scott Lang, Hope van Dyne, Janet van Dyne",
+    "synopsis": "A rescue mission takes the Pym family deeper into the Quantum Realm.",
+    "event": "Janet returns after decades away.",
+    "credits": "The Snap strands Scott. A giant ant keeps playing drums in an empty house.",
+    "id": 20,
+    "name": "Ant-Man and the Wasp",
+    "phase": 3,
+    "order": 20,
+    "related": [
+      22,
+      31
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2019-03-08",
+    "cast": "Carol Danvers, Nick Fury, Talos",
+    "synopsis": "A warrior with missing memories lands on Earth in 1995 and questions her orders.",
+    "event": "Carol learns the truth about the Skrulls and gives Fury a pager.",
+    "credits": "Carol answers the distress call at Avengers HQ. Goose coughs up the Tesseract.",
+    "id": 21,
+    "name": "Captain Marvel",
+    "phase": 3,
+    "order": 1,
+    "related": [
+      6,
+      22,
+      33
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2019-04-26",
+    "cast": "Steve Rogers, Tony Stark, Natasha Romanoff, Scott Lang",
+    "synopsis": "The survivors attempt a risky journey through their own history.",
+    "event": "The vanished return. Tony stops Thanos and Steve passes his shield to Sam.",
+    "credits": "No narrative credit scene. A metallic hammering sound recalls Tony’s workshop.",
+    "id": 22,
+    "name": "Avengers: Endgame",
+    "phase": 3,
+    "order": 22,
+    "related": [
+      23,
+      35
+    ],
+    "avengers": true,
+    "multi": true
+  },
+  {
+    "date": "2019-07-02",
+    "cast": "Peter Parker, MJ, Quentin Beck",
+    "synopsis": "Peter’s school holiday becomes a test of whom to trust after Tony’s death.",
+    "event": "Mysterio weaponises drones and fabricated images.",
+    "credits": "Peter is publicly unmasked. Talos and Soren have been standing in for Fury and Hill.",
+    "id": 23,
+    "name": "Spider-Man: Far From Home",
+    "phase": 3,
+    "order": 25,
+    "related": [
+      27
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2021-07-09",
+    "cast": "Natasha Romanoff, Yelena Belova, Red Guardian",
+    "synopsis": "After the Avengers split, Natasha follows a trail back to her childhood family.",
+    "event": "The Red Room falls and its Widows regain control.",
+    "credits": "Valentina points Yelena towards Clint, blaming him for Natasha’s death.",
+    "id": 24,
+    "name": "Black Widow",
+    "phase": 4,
+    "order": 15,
+    "related": [
+      13,
+      22,
+      36
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2021-09-03",
+    "cast": "Shang-Chi, Katy, Wenwu",
+    "synopsis": "A valet returns to confront his father and the organisation he fled.",
+    "event": "Shang-Chi inherits the Ten Rings at Ta Lo.",
+    "credits": "Wong, Carol and Bruce investigate a signal. Xialing takes command of the organisation.",
+    "id": 25,
+    "name": "Shang-Chi and the Legend of the Ten Rings",
+    "phase": 4,
+    "order": 23,
+    "related": [
+      7,
+      14
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2021-11-05",
+    "cast": "Sersi, Ikaris, Thena",
+    "synopsis": "Ancient protectors discover why they were sent to Earth.",
+    "event": "They stop the emergence of the Celestial Tiamut.",
+    "credits": "Eros offers help. An unseen voice questions Dane as he reaches for the Ebony Blade.",
+    "id": 26,
+    "name": "Eternals",
+    "phase": 4,
+    "order": 24,
+    "related": [
+      35
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2021-12-17",
+    "cast": "Peter Parker, Stephen Strange, MJ",
+    "synopsis": "An attempt to erase public knowledge of Peter’s identity pulls strangers from other worlds into his life.",
+    "event": "Three Spider-Men work together before the world forgets Peter.",
+    "credits": "Eddie Brock leaves a trace of symbiote behind. The original release includes a Doctor Strange preview.",
+    "id": 27,
+    "name": "Spider-Man: No Way Home",
+    "phase": 4,
+    "order": 26,
+    "related": [
+      23,
+      28
+    ],
+    "avengers": false,
+    "multi": true
+  },
+  {
+    "date": "2022-05-06",
+    "cast": "Stephen Strange, America Chavez, Wanda Maximoff",
+    "synopsis": "Strange protects a teenager who can cross universes from a grieving Wanda.",
+    "event": "The travellers meet the Illuminati and Wanda destroys the Darkhold across realities.",
+    "credits": "Clea asks Strange to address an incursion. Pizza Poppa’s spell finally ends.",
+    "id": 28,
+    "name": "Doctor Strange in the Multiverse of Madness",
+    "phase": 4,
+    "order": 27,
+    "related": [
+      14,
+      27
+    ],
+    "avengers": false,
+    "multi": true
+  },
+  {
+    "date": "2022-07-08",
+    "cast": "Thor, Jane Foster, Valkyrie, Gorr",
+    "synopsis": "A god killer brings Thor back into Jane’s orbit as she wields a restored Mjolnir.",
+    "event": "Jane makes a final stand and Thor adopts Gorr’s daughter.",
+    "credits": "Zeus sends Hercules after Thor. Heimdall welcomes Jane into Valhalla.",
+    "id": 29,
+    "name": "Thor: Love and Thunder",
+    "phase": 4,
+    "order": 29,
+    "related": [
+      17,
+      32
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2022-11-11",
+    "cast": "Shuri, Namor, Ramonda",
+    "synopsis": "A grieving nation faces a hidden civilisation threatened by the search for vibranium.",
+    "event": "Shuri assumes the Panther mantle and makes peace with Namor.",
+    "credits": "Nakia introduces Shuri to T’Challa’s son, who shares his father’s name.",
+    "id": 30,
+    "name": "Black Panther: Wakanda Forever",
+    "phase": 4,
+    "order": 28,
+    "related": [
+      18,
+      36
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2023-02-17",
+    "cast": "Scott Lang, Cassie Lang, Janet van Dyne, Kang",
+    "synopsis": "An experiment traps a family in a microscopic world ruled by an exile.",
+    "event": "The family defeats Kang but Scott doubts that the danger is over.",
+    "credits": "A council of Kangs assembles. Loki and Mobius watch Victor Timely give a demonstration.",
+    "id": 31,
+    "name": "Ant-Man and the Wasp: Quantumania",
+    "phase": 5,
+    "order": 30,
+    "related": [
+      20,
+      22
+    ],
+    "avengers": false,
+    "multi": true
+  },
+  {
+    "date": "2023-05-05",
+    "cast": "Rocket, Peter Quill, Nebula, Gamora",
+    "synopsis": "The Guardians race to save Rocket by uncovering the laboratory that created him.",
+    "event": "The team frees the captives and Rocket takes command.",
+    "credits": "A new lineup defends a settlement. Peter enjoys an ordinary breakfast with his grandfather.",
+    "id": 32,
+    "name": "Guardians of the Galaxy Vol. 3",
+    "phase": 5,
+    "order": 31,
+    "related": [
+      15,
+      29
+    ],
+    "avengers": false,
+    "multi": false
+  },
+  {
+    "date": "2023-11-10",
+    "cast": "Carol Danvers, Monica Rambeau, Kamala Khan",
+    "synopsis": "Three heroes swap locations whenever they activate their tangled powers.",
+    "event": "Monica seals a tear from the other side and Kamala approaches Kate Bishop.",
+    "credits": "Monica awakens in a different reality where Beast and a version of her mother are waiting.",
+    "id": 33,
+    "name": "The Marvels",
+    "phase": 5,
+    "order": 32,
+    "related": [
+      21,
+      34
+    ],
+    "avengers": false,
+    "multi": true
+  },
+  {
+    "date": "2024-07-26",
+    "cast": "Wade Wilson, Logan, Cassandra Nova",
+    "synopsis": "Wade recruits a reluctant Wolverine to keep his timeline from disappearing.",
+    "event": "Two unlikely partners overload the Time Ripper together.",
+    "credits": "Wade plays a recording that reveals what Johnny really said about Cassandra.",
+    "id": 34,
+    "name": "Deadpool & Wolverine",
+    "phase": 5,
+    "order": 36,
+    "related": [
+      33,
+      27
+    ],
+    "avengers": false,
+    "multi": true
+  },
+  {
+    "date": "2025-02-14",
+    "cast": "Sam Wilson, Joaquin Torres, Thaddeus Ross",
+    "synopsis": "Sam investigates a plot that threatens negotiations over a new metal.",
+    "event": "The Leader’s plan triggers Ross’s transformation into Red Hulk.",
+    "credits": "Sterns warns Sam about a threat from other worlds.",
+    "id": 35,
+    "name": "Captain America: Brave New World",
+    "phase": 5,
+    "order": 33,
+    "related": [
+      2,
+      22,
+      26
+    ],
+    "avengers": true,
+    "multi": false
+  },
+  {
+    "date": "2025-05-02",
+    "cast": "Yelena Belova, Bucky Barnes, Bob, John Walker",
+    "synopsis": "Discarded operatives discover they were sent to erase one another.",
+    "event": "The team reaches Bob inside the Void and Valentina brands them the New Avengers.",
+    "credits": "A cereal box joke follows the rebrand. Later, a spacecraft bearing a familiar four appears.",
+    "id": 36,
+    "name": "Thunderbolts*",
+    "phase": 5,
+    "order": 34,
+    "related": [
+      24,
+      37
+    ],
+    "avengers": true,
+    "multi": true
+  },
+  {
+    "date": "2025-07-25",
+    "cast": "Reed Richards, Sue Storm, Johnny Storm, Ben Grimm",
+    "synopsis": "On a retro-futurist Earth, a family must protect their child from Galactus.",
+    "event": "The Four work together to send Galactus through a portal.",
+    "credits": "A cloaked figure with a metal mask visits Franklin. An animated sequence celebrates the team.",
+    "id": 37,
+    "name": "The Fantastic Four: First Steps",
+    "phase": 6,
+    "order": 35,
+    "related": [
+      36
+    ],
+    "avengers": false,
+    "multi": true
+  }
+]
